@@ -1,0 +1,15 @@
+<RCC>
+  <qresource prefix="/i18n">
+    <file alias="luvarek-editor_es.qm">../translations/luvarek-editor_es.qm</file>
+    <file alias="luvarek-editor_ca.qm">../translations/luvarek-editor_ca.qm</file>
+    <file alias="luvarek-editor_pt.qm">../translations/luvarek-editor_pt.qm</file>
+    <file alias="luvarek-editor_fr.qm">../translations/luvarek-editor_fr.qm</file>
+    <file alias="luvarek-editor_de.qm">../translations/luvarek-editor_de.qm</file>
+    <file alias="luvarek-editor_it.qm">../translations/luvarek-editor_it.qm</file>
+    <file alias="luvarek-editor_hu.qm">../translations/luvarek-editor_hu.qm</file>
+    <file alias="luvarek-editor_ru.qm">../translations/luvarek-editor_ru.qm</file>
+    <file alias="luvarek-editor_ar.qm">../translations/luvarek-editor_ar.qm</file>
+    <file alias="luvarek-editor_ja.qm">../translations/luvarek-editor_ja.qm</file>
+    <file alias="luvarek-editor_zh.qm">../translations/luvarek-editor_zh.qm</file>
+  </qresource>
+</RCC>

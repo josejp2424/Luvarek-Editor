@@ -1,0 +1,20 @@
+[Desktop Entry]
+Type=Application
+Name=Luvarek Editor
+Comment=Text editor powered by Neovim
+Comment[es]=Editor de texto con motor Neovim
+Comment[ca]=Editor de text amb motor Neovim
+Comment[pt]=Editor de texto com motor Neovim
+Comment[fr]=Éditeur de texte utilisant Neovim
+Comment[de]=Texteditor auf Basis von Neovim
+Comment[it]=Editor di testo basato su Neovim
+Comment[hu]=Szövegszerkesztő Neovim motorral
+Comment[ru]=Текстовый редактор с движком Neovim
+Comment[ar]=محرر نصوص يعمل بمحرك Neovim
+Comment[ja]=Neovim を使用するテキストエディター
+Comment[zh]=使用 Neovim 引擎的文本编辑器
+Exec=luvarek-editor %F
+Icon=luvarek-editor
+Terminal=false
+Categories=Utility;TextEditor;Qt;
+MimeType=text/plain;

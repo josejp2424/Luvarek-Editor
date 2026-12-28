@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later
+     Copyright (C) 2026 Essora Project -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Luvarek Editor</title>
+  <!-- A folded sheet with an integrated editing nib; transparent surroundings. -->
+  <path d="M33 8h43l30 30v65c0 9-7 16-16 16H33c-9 0-16-7-16-16V24c0-9 7-16 16-16z"
+        fill="#354039" stroke="#89988b" stroke-width="2"/>
+  <path d="M76 8v23c0 4 3 7 7 7h23z" fill="#7D9B37"/>
+  <path d="M35 43h31M35 61h48M35 79h26" stroke="#edf1e9" stroke-width="7" stroke-linecap="round"/>
+  <!-- A distinct, restrained pen silhouette in the Essora accent. -->
+  <path d="M68 107l4-17 31-31c2-2 5-2 7 0l7 7c2 2 2 5 0 7L86 104z"
+        fill="#91ad4a" stroke="#354039" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M72 90l14 14-18 3z" fill="#e8efcf"/>
+  <path d="M101 61l15 15" stroke="#354039" stroke-width="3" stroke-linecap="round"/>
+</svg>
